@@ -3,7 +3,7 @@
 Turn any PDF, scan, photo or blank page into a **fillable PDF form**, entirely in your browser.
 One self-contained HTML file. No install, no server, no uploads. It works with the network off.
 
-Open `prepare-form.html` in Chrome, Edge, Firefox or Safari (double-clicking the file is fine).
+Open `index.html` in Chrome, Edge, Firefox or Safari (double-clicking the file is fine).
 
 ## Features
 
